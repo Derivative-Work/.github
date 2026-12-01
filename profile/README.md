@@ -32,7 +32,7 @@ This organization holds the source behind the videos, so anyone can see exactly 
 | [`all-systems-operational`](https://github.com/Derivative-Work/all-systems-operational) | Same, for [All Systems Operational](https://www.youtube.com/watch?v=J7RzSh6_usU) (AI-generated satire, a dramatization of an incident response) | Released 2026-11-17 |
 | [`share-the-shares`](https://github.com/Derivative-Work/share-the-shares) | Same, for [Share the Shares](https://www.youtube.com/watch?v=YpJn6DwTLlk) (AI-generated satire, not investment advice) | Released 2026-11-19 |
 | [`effective-immediately`](https://github.com/Derivative-Work/effective-immediately) | Same, for [Effective Immediately](https://www.youtube.com/watch?v=i5uLYgoSIkk) (AI-generated satire, not investment advice) | Released 2026-11-24 |
-| [`ration-your-ram`](https://github.com/Derivative-Work/ration-your-ram) | Same, for [Ration Your RAM](https://www.youtube.com/watch?v=CSNvI1Ey5gQ) | Release scheduled for 2026-11-28 |
+| [`ration-your-ram`](https://github.com/Derivative-Work/ration-your-ram) | Same, for [Ration Your RAM](https://www.youtube.com/watch?v=CSNvI1Ey5gQ) | Released 2026-11-28 |
 | [`music-deslop`](https://github.com/Derivative-Work/music-deslop) | A post-filter that restores the transients and high-frequency detail that AI music generators smear | In development; release undecided |
 
 ## How each video was made
