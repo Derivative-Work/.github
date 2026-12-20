@@ -35,6 +35,7 @@ This organization holds the source behind the videos, so anyone can see exactly 
 | [`ration-your-ram`](https://github.com/Derivative-Work/ration-your-ram) | Same, for [Ration Your RAM](https://www.youtube.com/watch?v=CSNvI1Ey5gQ) | Released 2026-11-28 |
 | [`not-immediate-and-widespread`](https://github.com/Derivative-Work/not-immediate-and-widespread) | Same, for [(Not) Immediate and Widespread](https://www.youtube.com/watch?v=cGos3A8bTH8) (AI-generated satire, not investment advice) | Released 2026-12-08 |
 | [`chapter-one`](https://github.com/Derivative-Work/chapter-one) | Same, for [Chapter One (The Torment Nexus Suite)](https://www.youtube.com/watch?v=sgghTE6Lx50) (AI-generated satire, not investment advice) | Released 2026-12-14 |
+| [`twelve-months`](https://github.com/Derivative-Work/twelve-months) | Same, for [The Twelve Months of (GitHub) Outage](https://www.youtube.com/watch?v=27sTzfIRxZI) (AI-generated satire, not investment advice) | Released 2026-12-19 |
 | [`music-deslop`](https://github.com/Derivative-Work/music-deslop) | A post-filter that restores the transients and high-frequency detail that AI music generators smear | In development; release undecided |
 
 ## How each video was made
