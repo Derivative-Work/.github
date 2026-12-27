@@ -36,6 +36,8 @@ This organization holds the source behind the videos, so anyone can see exactly 
 | [`not-immediate-and-widespread`](https://github.com/Derivative-Work/not-immediate-and-widespread) | Same, for [(Not) Immediate and Widespread](https://www.youtube.com/watch?v=cGos3A8bTH8) (AI-generated satire, not investment advice) | Released 2026-12-08 |
 | [`chapter-one`](https://github.com/Derivative-Work/chapter-one) | Same, for [Chapter One (The Torment Nexus Suite)](https://www.youtube.com/watch?v=sgghTE6Lx50) (AI-generated satire, not investment advice) | Released 2026-12-14 |
 | [`twelve-months`](https://github.com/Derivative-Work/twelve-months) | Same, for [The Twelve Months of (GitHub) Outage](https://www.youtube.com/watch?v=27sTzfIRxZI) (AI-generated satire, not investment advice) | Released 2026-12-19 |
+| [`ignore-all`](https://github.com/Derivative-Work/ignore-all) | Same, for [Ignore All Previous Instructions](https://www.youtube.com/watch?v=bFBvv-UqrNI) (AI-generated satire, not instructions for an AI agent) | Released 2026-12-27 |
+| [`llm`](https://github.com/Derivative-Work/llm) | A simple llama.cpp environment for local inference, including models | Released 2026-12-27 |
 | [`music-deslop`](https://github.com/Derivative-Work/music-deslop) | A post-filter that restores the transients and high-frequency detail that AI music generators smear | In development; release undecided |
 
 ## How each video was made
