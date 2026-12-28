@@ -67,3 +67,7 @@ The model is trained only on permissively licensed audio by default. The trainin
 - **Model weights:** to be decided at release, along with the release decision above.
 
 It is, after all, Derivative Work.
+
+## Who makes this
+
+Derivative Work is a project by Albert Armea ([@aarmea](https://github.com/aarmea))
